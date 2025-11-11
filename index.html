@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linktree Musik</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-image {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile h1 {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .profile p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .link-button {
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 15px;
+            padding: 20px;
+            text-decoration: none;
+            color: #333;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .link-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        .link-button:hover .icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .icon {
+            font-size: 32px;
+            transition: transform 0.3s ease;
+            min-width: 40px;
+            text-align: center;
+        }
+
+        .link-content {
+            flex: 1;
+            text-align: left;
+        }
+
+        .link-title {
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .link-description {
+            font-size: 13px;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .profile h1 {
+                font-size: 24px;
+            }
+
+            .link-title {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <div class="profile-image">🎵</div>
+            <h1>Koleksi Musik Saya</h1>
+            <p>Pilih kategori musik favoritmu</p>
+        </div>
+
+        <div class="links">
+            <a href="#indonesian" class="link-button" onclick="showAlert('Lagu Indonesia'); return false;">
+                <div class="icon">🇮🇩</div>
+                <div class="link-content">
+                    <div class="link-title">Lagu Bahasa Indonesia</div>
+                    <div class="link-description">Koleksi lagu-lagu Indonesia terbaik</div>
+                </div>
+            </a>
+
+            <a href="#western" class="link-button" onclick="showAlert('Lagu Barat'); return false;">
+                <div class="icon">🎸</div>
+                <div class="link-content">
+                    <div class="link-title">Lagu Bahasa Barat</div>
+                    <div class="link-description">Hits internasional dari seluruh dunia</div>
+                </div>
+            </a>
+
+            <a href="#filipino" class="link-button" onclick="showAlert('Lagu Filipina'); return false;">
+                <div class="icon">🇵🇭</div>
+                <div class="link-content">
+                    <div class="link-title">Lagu Bahasa Filipina</div>
+                    <div class="link-description">Musik populer dari Filipina</div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        function showAlert(category) {
+            alert('Anda memilih: ' + category + '\n\nGanti URL di href dengan link playlist musik Anda!');
+        }
+    </script>
+</body>
+</html>
